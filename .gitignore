@@ -3,6 +3,7 @@ dist
 .DS_Store
 .env
 .idea
+.replit
 server/public
 vite.config.ts.*
 *.tar.gz
